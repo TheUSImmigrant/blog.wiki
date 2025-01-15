@@ -7,8 +7,11 @@ Form [I-140](https://theusimmigrant.com/what-is-i-140-process-guidelines/) is yo
 
 This form's main job is to give a noncitizen the thumbs-up for an employment visa. Usually, it's your soon-to-be boss who sends this to the folks at the U.S. Citizenship and Immigration Services (USCIS). They use it to fit you into one of these work categories:
 •	EB-1: You're top-notch if you have crazy skills, do research like an Einstein, or manage a big team across countries.
+
 •	EB-2: Got an advanced degree or skills that make you stand out from the crowd? You're up!
+
 •	EB-3: For the skilled types, pros with a degree, and those who work hard but don’t need a diploma.
+
 Sending off Form I-140 means the employer is dead set on hiring you, believes you tick all the boxes, and isn’t fooling around with a fake job offer.
 
 ## Eligibility Criteria
