@@ -1,8 +1,10 @@
 
 # Understanding Form I-140 Processing Time
+
 Form [I-140](https://theusimmigrant.com/what-is-i-140-process-guidelines/) is your go-to document for noncitizens who are after employment-based visas in the U.S. Think of it as your golden ticket to a work life in the States. Knowing what it's for and who can apply will keep both bosses and workers in the loop.
 
 ## Purpose of Form I-140
+
 This form's main job is to give a noncitizen the thumbs-up for an employment visa. Usually, it's your soon-to-be boss who sends this to the folks at the U.S. Citizenship and Immigration Services (USCIS). They use it to fit you into one of these work categories:
 •	EB-1: You're top-notch if you have crazy skills, do research like an Einstein, or manage a big team across countries.
 •	EB-2: Got an advanced degree or skills that make you stand out from the crowd? You're up!
@@ -12,14 +14,14 @@ Sending off Form I-140 means the employer is dead set on hiring you, believes yo
 ## Eligibility Criteria
 
 Your pass to use Form I-140 depends on what skills and experience you bring to the table. Here’s what you need for each category:
-•	### EB-1:
+•	**EB-1:**
 •	Extraordinary skills: You've made waves nationally or globally.
 •	Great professors and researchers: Your name’s known in your field.
 •	Execs and managers: You've bossed it up for a year at a qualifying company.
-•	### EB-2:
+•	**EB-2:**
 •	Advanced degree: A U.S. advanced degree or equivalent is in your pocket.
 •	Exceptional ability: You've got standout skills in arts, sciences, or business.
-•	### EB-3:
+•	**EB-3:**
 •	Skilled workers: Got at least two years of training or experience? This is for you.
 •	Professionals: Holding a U.S. bachelor's degree or something similar from abroad.
 •	Other workers: Handling jobs that aren't just fly-by-night gigs.
